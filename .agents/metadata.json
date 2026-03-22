@@ -1,0 +1,13 @@
+{
+  "version": "1.1.0",
+  "organization": "Silog Backend",
+  "date": "March 2026",
+  "abstract": "Backend engineering guide for the Silog NestJS codebase. It consolidates the repository's agent rules into a single operating reference for architecture, dependency injection, security, performance, testing, API design, and delivery practices.",
+  "references": [
+    "docs/ARCHITECTURE.md",
+    "docs/SECURITY.md",
+    "docs/RELIABILITY.md",
+    "docs/references/index.md",
+    ".agents/rules/"
+  ]
+}
